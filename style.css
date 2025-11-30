@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    font-family: monospace;
+    display: flex;
+    justify-content: center;
+}
+
+h1 {
+    font-size: 40px;
+    color: #050E3C;
+}
+
+main{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    outline: 1px solid white;
+}
+
+#fullname {
+    width: 800px;
+    height: 60px;
+    background-color: crimson;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+#short {
+    width:200px;
+    height: 50px;
+    background-color: #0e55c8;
+    font-size: 40px;
+}
+
+#captain{
+    width: 400px;
+    height: 60px;
+    background-color: #243c95;
+    font-size: 50px;
+}
+
+#trophy {
+    width: 100px;
+    height: 50px;
+    background-color: lightseagreen;
+    font-size: 30px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 25px;
+    border-radius: 10px;
+    border: none;
+    background-color: chartreuse;
+    font-weight: 600;
+}
+
+button:active{
+    scale: 0.95;
+}
